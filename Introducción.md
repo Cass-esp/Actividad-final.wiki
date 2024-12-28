@@ -22,3 +22,13 @@ Enlistado de las bibliotecas de ciencia de datos
 5. Pandas 
 6. PyTorch
 7. Scikit-learn
+
+
+Herramienta de ciencia de datos 
+————————————————————————————————
+Anaconda 
+Jupyter Notebooks
+R Studie 
+Spyder
+Zeppelin 
+———————————————————————————————
