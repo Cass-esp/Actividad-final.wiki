@@ -1,0 +1,1 @@
+A continuación se mostrarán ejemplos de algunas expresiones aritméticas (Python).
