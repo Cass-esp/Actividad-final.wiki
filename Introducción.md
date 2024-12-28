@@ -27,11 +27,11 @@ Enlistado de las bibliotecas de ciencia de datos
 Herramienta de ciencia de datos 
 ***
 
-
-
-
+***
 Anaconda 
 Jupyter Notebooks
 R Studie 
 Spyder
 Zeppelin 
+
+***
