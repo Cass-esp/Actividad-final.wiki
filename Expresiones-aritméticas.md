@@ -1,4 +1,4 @@
-A continuación se mostrarán ejemplos de algunas expresiones aritméticas (Python).
+********************A continuación se mostrarán ejemplos de algunas expresiones aritméticas (Python).
 
 # Comentarios explicando la operación
 # Esta expresión realiza una suma, resta, multiplicación y división básicas
@@ -8,7 +8,7 @@ A continuación se mostrarán ejemplos de algunas expresiones aritméticas (Pyth
 a = 10
 b = 5
 
-# Realizar las operaciones aritméticas
+# Realizar las operaciones _****aritméticas****_
 suma = a + b      # Suma
 resta = a - b     # Resta
 multiplicacion = a * b  # Multiplicación
