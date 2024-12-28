@@ -13,3 +13,12 @@ Enlistado de los lenguajes de la ciencia de datos:
 10. Scala 
 11. SQL
 12. Visual Basic 
+
+Enlistado de las bibliotecas de ciencia de datos 
+1. Apache Spark 
+2. Keras 
+3. Matplotlib 
+4. Numpy 
+5. Pandas 
+6. PyTorch
+7. Scikit-learn
